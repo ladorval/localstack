@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+
+  mycontainer:
+
+    build: .
+    environment:
+      - AWS_ACCESS_KEY_ID=test
+      - AWS_SECRET_ACCESS_KEY=test
+      - AWS_REGION=us-east-1
+      - AWS_ENDPOINT_URL=http://localstack:4566
+    networks:
+      - lstk_network
+networks:
+  lstk_network:
+    name: localstack_lstk_network
+    external: true

@@ -1,0 +1,14 @@
+FROM python:3.10-slim
+
+# Install `dig` and `ip` to help diagnose networking
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends \
+    dnsutils \
+    iproute2
+RUN python3 -m pip install \
+    boto3 \
+    awscli \
+    awscli-local
+COPY main.py /main.py
+RUN chmod +x /main.py
+CMD ["python", "/main.py"]
