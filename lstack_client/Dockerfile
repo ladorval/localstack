@@ -9,6 +9,7 @@ RUN python3 -m pip install \
     boto3 \
     awscli \
     awscli-local
+    aws-sam-cli
 COPY main.py /main.py
 RUN chmod +x /main.py
 CMD ["python", "/main.py"]
