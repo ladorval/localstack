@@ -15,6 +15,7 @@ services:
       - "/var/run/docker.sock:/var/run/docker.sock"
     networks:
       - lstk_network
+    privileged: true
 networks:
   lstk_network:
     name: localstack_lstk_network
