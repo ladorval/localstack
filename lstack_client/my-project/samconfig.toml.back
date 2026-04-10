@@ -1,0 +1,7 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "hello-world"
+region = "us-east-1"
+resolve_s3 = true # creates or selects a bucket for artifacts
+capabilities = "CAPABILITY_IAM"
