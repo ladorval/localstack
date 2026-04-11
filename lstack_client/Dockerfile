@@ -5,7 +5,8 @@ RUN apt-get update && \
     apt-get install -y --no-install-recommends \
     dnsutils \
     iproute2 \
-    p7zip-full
+    p7zip-full \
+    curl
 RUN python3 -m pip install \
     boto3 \
     awscli \
