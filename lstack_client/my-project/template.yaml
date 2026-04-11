@@ -10,7 +10,7 @@ Resources:
       Timeout: 1200
       MemorySize: 4096
       Handler: app.lambda_handler
-      Runtime: python3.9
+      Runtime: python3.12
       Events:
         HelloWorld:
           Type: Api
